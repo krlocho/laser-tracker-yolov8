@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+runs/
+dataset/images/
+dataset/labels/
+*.pt
+.DS_Store
+
+# Paquete de subida a Colab
+proyecto-ia.zip
